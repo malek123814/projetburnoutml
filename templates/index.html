@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Burnout Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Détection du Burnout Étudiant</h1>
+    <p class="subtitle">Système intelligent basé sur Machine Learning</p>
+
+    <form action="/predict" method="POST">
+
+        <label>Genre</label>
+        <select name="gender" required>
+            <option value="Male">Homme</option>
+            <option value="Female">Femme</option>
+        </select>
+
+        <label>Âge</label>
+        <input type="number" name="age" min="15" max="40" required>
+<label>Filière</label>
+<select name="course" required>
+    <option value="Engineering">Engineering</option>
+    <option value="BCS">BCS</option>
+    <option value="BIT">BIT</option>
+    <option value="Mathematics">Mathematics</option>
+    <option value="Psychology">Psychology</option>
+    <option value="Laws">Laws</option>
+    <option value="Human Resources">Human Resources</option>
+    <option value="Koe">Koe</option>
+</select>
+        <label>Année d'étude</label>
+        <select name="year" required>
+            <option value="year 1">1ère année</option>
+            <option value="year 2">2ème année</option>
+            <option value="year 3">3ème année</option>
+            <option value="year 4">4ème année</option>
+        </select>
+
+        <label>CGPA</label>
+        <select name="cgpa" required>
+            <option value="0 - 1.99">0 - 1.99</option>
+            <option value="2.00 - 2.49">2.00 - 2.49</option>
+            <option value="2.50 - 2.99">2.50 - 2.99</option>
+            <option value="3.00 - 3.49">3.00 - 3.49</option>
+            <option value="3.50 - 4.00">3.50 - 4.00</option>
+        </select>
+
+        <label>État matrimonial</label>
+        <select name="marital" required>
+            <option value="No">Non marié</option>
+            <option value="Yes">Marié</option>
+        </select>
+
+        <label>Dépression</label>
+        <select name="depression" required>
+            <option value="No">Non</option>
+            <option value="Yes">Oui</option>
+        </select>
+
+        <label>Anxiété</label>
+        <select name="anxiety" required>
+            <option value="No">Non</option>
+            <option value="Yes">Oui</option>
+        </select>
+
+        <label>Crise de panique</label>
+        <select name="panic" required>
+            <option value="No">Non</option>
+            <option value="Yes">Oui</option>
+        </select>
+
+        <label>Traitement spécialisé</label>
+        <select name="treatment" required>
+            <option value="No">Non</option>
+            <option value="Yes">Oui</option>
+        </select>
+
+        <button type="submit">Prédire le risque</button>
+    </form>
+</div>
+
+</body>
+</html>

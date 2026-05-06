@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Résultat</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container result">
+    <h1>Résultat de la prédiction</h1>
+
+    <div class="result-box {{ result_class }}">
+        <h2>{{ prediction }}</h2>
+        <div class="percentage">{{ percentage }}%</div>
+
+        <div class="progress">
+            <div class="progress-bar {{ result_class }}" style="width: {{ percentage }}%;"></div>
+        </div>
+
+        <p>{{ message }}</p>
+    </div>
+
+    <p class="warning">
+        Ce système est un outil d’aide à la décision basé sur le Machine Learning.
+        Il ne remplace pas un diagnostic médical ou psychologique professionnel.
+    </p>
+
+    <a href="/">Faire une autre prédiction</a>
+</div>
+
+</body>
+</html>
